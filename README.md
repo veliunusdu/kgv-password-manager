@@ -23,3 +23,4 @@ See: `THREAT_MODEL.md`
 ## Install
 ```bash
 pnpm install
+# kgv-password-manager
